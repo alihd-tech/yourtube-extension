@@ -1,0 +1,33 @@
+/* Styles for YouTube integration */
+[data-yourtube-share] {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Ensure button doesn't interfere with YouTube's layout */
+[data-yourtube-share]:hover {
+  z-index: 9999 !important;
+}
+
+/* Custom scrollbar for extension popup */
+.yourtube-extension-popup::-webkit-scrollbar {
+  width: 6px;
+}
+
+.yourtube-extension-popup::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.yourtube-extension-popup::-webkit-scrollbar-thumb {
+  background: #ef4444;
+  border-radius: 3px;
+}
+
+.yourtube-extension-popup::-webkit-scrollbar-thumb:hover {
+  background: #dc2626;
+}
